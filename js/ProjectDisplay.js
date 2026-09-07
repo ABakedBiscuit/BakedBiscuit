@@ -9,12 +9,22 @@ fetch("data/projects.json")
     .then(projects => {
         const project = projects.find(p => p.id == id);
         const imagesHTML = Object.values(project.GameplayImages[0]).map(image => ` <img src="${image}" alt="${project.Title}">`).join("");
+        const songsHTML = project.SongData ? project.SongData.map(song => `
+            <div class="song-card">
+                <img src"${song.Cover}" alt="${song.Title}">
+                <p>${song.Title}</p>
+                <audio controls>
+                    <source src="${song.MP3}" type="audio/mpeg">
+                </audio>
+            </div>
+            `).join("") : "";
         projectTitle.innerHTML = `
         <div>
             <p>${project.Title}</p>
         `;
         projectInfo.innerHTML = `
         <div >
+            <a href=${project.Link} class="link">Play it here!</a>
             <p>${project.Timeline}<br><br>${project.Description}</p>
         </div>
         `;
@@ -22,6 +32,9 @@ fetch("data/projects.json")
         <div class="project-images">
             ${imagesHTML}
         </div>
-        <a href=${project.Link} class="link">Play it here!</a>
+        <div class="project-audios">
+            ${project.SongData ? `${project.Title} Soundtrack` : ""}
+            ${songsHTML}
+        </div>
         `
     })

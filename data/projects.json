@@ -17,6 +17,23 @@
             "image7":"images/Kitchen7.jpg"
         }
     ],
+    "SongData":[
+            {
+                "Title":"Sea Of Tomato",
+                "MP3":"audio/Sea Of Tomato.mp3",
+                "Cover":"images/CK1.jpg"
+            },
+            {
+                "Title":"Pollo Cortado",
+                "MP3":"audio/Pollo Cortado.mp3",
+                "Cover":"images/CK2.jpg"
+            },
+            {
+                "Title":"Silver Requiem",
+                "MP3":"audio/Silver Requiem.mp3",
+                "Cover":"images/CK3.jpg"
+            }
+        ],
     "Link":"https://drive.google.com/drive/folders/1nJUlwbeSZF5H-rE-OH6YALyLKMgtiXOg?usp=sharing"
     },
     {
@@ -37,6 +54,13 @@
                 "image7":"images/Flesh7.png",
                 "image8":"images/Flesh8.jpg",
                 "image9":"images/Flesh9.png"
+            }
+        ],
+        "SongData":[
+            {
+                "Title":"Willow Leaves",
+                "MP3":"audio/Willow Leaves.mp3",
+                "Cover":"images/FP1"
             }
         ],
         "Link":"https://drive.google.com/drive/folders/1MLYYwRw33tN2mTroJyjaQWGZPgBexnx5?usp=sharing"
@@ -76,6 +100,28 @@
                 "image4":"images/Fishy4.jpg",
                 "image5":"images/Fishy5.jpg",
                 "image6":"images/Fishy6.jpg"
+            }
+        ],
+        "SongData":[
+            {
+                "Title":"Lost Locus",
+                "MP3":"audio/Lost Locus.mp3",
+                "Cover":"images/FF1"
+            },
+            {
+                "Title":"Diving Fishing",
+                "MP3":"audio/Divine Fishing.mp3",
+                "Cover":"images/FF2"
+            },
+            {
+                "Title":"Boastful Bears",
+                "MP3":"audio/Boastful Bears.mp3",
+                "Cover":"images/FF3"
+            },
+            {
+                "Title":"High Class",
+                "MP3":"audio/High Class.mp3",
+                "Cover":"images/FF4"
             }
         ],
         "Link":"https://drive.google.com/drive/folders/1RTrM61nmQ_Q6B-NaNhxXxjwO5xJAAdB0?usp=sharing"
