@@ -124,9 +124,9 @@
     {
         "id":5,
         "Title":"Generic Horror Game",
-        "ShortDescription":"Baked Biscuits original game. We started this project to test if we could really make a game. It was intended to be a short horror game where you play as a school janitor after hours. This was not a very well made game, but it showcases our first attempts at making simple game mechanics.",
+        "ShortDescription":"Baked Biscuits original game. We started this project to test if we could really make a game. It was intended to be a short horror game where you play as a school janitor after hours. This wasn't a very well-made game, but it showcases our first attempts at simple game mechanics.",
         "Timeline":"Development Period: December 2024 - January 2025",
-        "Description":"TBD",
+        "Description":"Untitled Horror Game was our first attempt at a game. This was the first time either of us had really used Unity, or really any real game engine. The project introduced us to concepts like version control, prefabs, baked lighting, and more. UHG was supposed to be a short and simple game. It was set in a British school in the 90s after hours, and you were the sole janitor/maintenance guy. We both wanted our company name to match the game's setting, so we chose “biscuits” because it sounded British; that's how we came up with Baked Biscuit. UHG essentially turned into a cleaning simulator with some tasks mixed in; there was almost no horror.",
         "MainImage":"images/HorrorMain.jpg",
         "GameplayImages":[
             {
