@@ -17,21 +17,19 @@
             "image7":"images/Kitchen7.jpg"
         }
     ],
+    "Cover":"images/CK.png",
     "SongData":[
             {
                 "Title":"Sea Of Tomato",
-                "MP3":"audio/Sea Of Tomato.mp3",
-                "Cover":"images/CK1.jpg"
+                "MP3":"audio/Sea Of Tomato.mp3"
             },
             {
                 "Title":"Pollo Cortado",
-                "MP3":"audio/Pollo Cortado.mp3",
-                "Cover":"images/CK2.jpg"
+                "MP3":"audio/Pollo Cortado.mp3"
             },
             {
                 "Title":"Silver Requiem",
-                "MP3":"audio/Silver Requiem.mp3",
-                "Cover":"images/CK3.jpg"
+                "MP3":"audio/Silver Requiem.mp3"
             }
         ],
     "Link":"https://drive.google.com/drive/folders/1nJUlwbeSZF5H-rE-OH6YALyLKMgtiXOg?usp=sharing"
@@ -56,11 +54,11 @@
                 "image9":"images/Flesh9.png"
             }
         ],
+        "Cover":"images/FP.jpg",
         "SongData":[
             {
                 "Title":"Willow Leaves",
-                "MP3":"audio/Willow Leaves.mp3",
-                "Cover":"images/FP1"
+                "MP3":"audio/Willow Leaves.mp3"
             }
         ],
         "Link":"https://drive.google.com/drive/folders/1MLYYwRw33tN2mTroJyjaQWGZPgBexnx5?usp=sharing"
@@ -102,26 +100,23 @@
                 "image6":"images/Fishy6.jpg"
             }
         ],
+        "Cover":"images/FF.jpg",
         "SongData":[
             {
                 "Title":"Lost Locus",
-                "MP3":"audio/Lost Locus.mp3",
-                "Cover":"images/FF1"
+                "MP3":"audio/Lost Locus.mp3"
             },
             {
                 "Title":"Diving Fishing",
-                "MP3":"audio/Divine Fishing.mp3",
-                "Cover":"images/FF2"
+                "MP3":"audio/Divine Fishing.mp3"
             },
             {
                 "Title":"Boastful Bears",
-                "MP3":"audio/Boastful Bears.mp3",
-                "Cover":"images/FF3"
+                "MP3":"audio/Boastful Bears.mp3"
             },
             {
                 "Title":"High Class",
-                "MP3":"audio/High Class.mp3",
-                "Cover":"images/FF4"
+                "MP3":"audio/High Class.mp3"
             }
         ],
         "Link":"https://drive.google.com/drive/folders/1RTrM61nmQ_Q6B-NaNhxXxjwO5xJAAdB0?usp=sharing"

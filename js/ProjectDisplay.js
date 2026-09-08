@@ -11,7 +11,7 @@ fetch("data/projects.json")
         const imagesHTML = Object.values(project.GameplayImages[0]).map(image => ` <img src="${image}" alt="${project.Title}">`).join("");
         const songsHTML = project.SongData ? project.SongData.map(song => `
             <div class="song-card">
-                <img src"${song.Cover}" alt="${song.Title}">
+                <img src="${project.Cover}" alt="${song.Title}">
                 <p>${song.Title}</p>
                 <audio controls>
                     <source src="${song.MP3}" type="audio/mpeg">
