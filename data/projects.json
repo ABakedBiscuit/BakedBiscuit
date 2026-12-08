@@ -1,144 +1,173 @@
 [
     {
-    "id":1,
-    "Title":"Culture Kitchen",
-    "ShortDescription":"Our latest and most complete game. Culture Kitchen is a cooking simulator with some tycoon-like elements. Manage ingredients, create dishes, serve customers, and pay your taxes!",
-    "Timeline":"Development Period: March 2026 - Present",
-    "Description":"Culture Kitchen started as a school project for Zack, and because of this, it has become our most cohesive and (arguably) fun game yet. In this game, every item is physics-based. Combine ingredients to create the correct dishes to serve your customers. Every day, it gets harder to keep up with orders as your restaurant gains popularity. To make every day more interesting, we plan on adding a randomized event system. There might be a recall on some ingredients, or perhaps the city turned off your water! This feature, as well as adding a slew of new dishes, is what we currently have planned. As of now, development has temporarily paused as we find our footing; One of us is starting school, and one of us has recently graduated.<br><br>Culture Kitchen is still in active development and may change drastically in the future. Our latest build is available to play in the Baked Biscuit Discord.",
-    "MainImage":"images/KitchenMain.jpg",
-    "GameplayImages":[
-        {
-            "image1":"images/Kitchen1.jpg",
-            "image2":"images/Kitchen2.jpg",
-            "image3":"images/Kitchen3.jpg",
-            "image4":"images/Kitchen4.jpg",
-            "image5":"images/Kitchen5.jpg",
-            "image6":"images/Kitchen6.jpg",
-            "image7":"images/Kitchen7.jpg"
-        }
-    ],
-    "Cover":"images/CK.png",
-    "SongData":[
+        "id": 1,
+        "Title": "Culture Kitchen",
+        "ShortDescription": "Our latest and most complete game. Culture Kitchen is a cooking simulator with some tycoon-like elements. Manage ingredients, create dishes, serve customers, and pay your taxes!",
+        "Timeline": "Development Period: March 2026 - Present",
+        "Description": "Culture Kitchen started as a school project for Zack, and because of this, it has become our most cohesive and (arguably) fun game yet. In this game, every item is physics-based. Combine ingredients to create the correct dishes to serve your customers. Every day, it gets harder to keep up with orders as your restaurant gains popularity. To make every day more interesting, we plan on adding a randomized event system. There might be a recall on some ingredients, or perhaps the city turned off your water! This feature, as well as adding a slew of new dishes, is what we currently have planned. As of now, development has temporarily paused as we find our footing; One of us is starting school, and one of us has recently graduated.<br><br>Culture Kitchen is still in active development and may change drastically in the future. Our latest build is available to play in the Baked Biscuit Discord.",
+        "MainImage": "images/KitchenMain.jpg",
+        "GameplayImages": [
             {
-                "Title":"Sea Of Tomato",
-                "MP3":"audio/Sea Of Tomato.mp3"
-            },
-            {
-                "Title":"Pollo Cortado",
-                "MP3":"audio/Pollo Cortado.mp3"
-            },
-            {
-                "Title":"Silver Requiem",
-                "MP3":"audio/Silver Requiem.mp3"
+                "image1": "images/Kitchen1.jpg",
+                "image2": "images/Kitchen2.jpg",
+                "image3": "images/Kitchen3.jpg",
+                "image4": "images/Kitchen4.jpg",
+                "image5": "images/Kitchen5.jpg",
+                "image6": "images/Kitchen6.jpg",
+                "image7": "images/Kitchen7.jpg"
             }
         ],
-    "Link":"https://drive.google.com/drive/folders/1nJUlwbeSZF5H-rE-OH6YALyLKMgtiXOg?usp=sharing"
+        "Cover": "images/CK.png",
+        "SongData": [
+            {
+                "Title": "Sea Of Tomato",
+                "MP3": "audio/Sea Of Tomato.mp3"
+            },
+            {
+                "Title": "Pollo Cortado",
+                "MP3": "audio/Pollo Cortado.mp3"
+            },
+            {
+                "Title": "Silver Requiem",
+                "MP3": "audio/Silver Requiem.mp3"
+            }
+        ],
+        "Link": "https://drive.google.com/drive/folders/1nJUlwbeSZF5H-rE-OH6YALyLKMgtiXOg?usp=sharing",
+        "Resources": []
     },
     {
-        "id":2,
-        "Title":"The Flesh Pit",
-        "ShortDescription":"A take on the internet worldbuilding project, “The Mystery Flesh Pit”. This game was intended to be a first person roguelite dungeon crawler, where you would solve puzzles, avoid enemies, collect items, and uncover the larger narrative of the game.",
-        "Timeline":"Development Period: July 2025 - September 2025",
-        "Description":"The Flesh Pit is a small dungeon crawler set in the world of The Mystery Flesh Pit by Trevor Roberts. Initially, we didn’t have much of an idea beyond the setting and some basic gameplay concepts. Development started quickly, and we got a lot done in a single month. Unfortunately, because of this loose design, we lost much of the game's direction, and our motivation dwindled. These reasons, paired with both of us being busy outside of development, meant that The Flesh Pit had to be dropped for the time being. <br><br>The Flesh Pit has the most complete set of art assets of any project we’ve made so far, including 15 unique rooms, ~5 items, and 40+ reusable props/assets. Below is a feature list for the game in its current state.",
-        "MainImage":"images/FleshMain.png",
-        "GameplayImages":[
+        "id": 2,
+        "Title": "The Flesh Pit",
+        "ShortDescription": "A take on the internet worldbuilding project, “The Mystery Flesh Pit”. This game was intended to be a first person roguelite dungeon crawler, where you would solve puzzles, avoid enemies, collect items, and uncover the larger narrative of the game.",
+        "Timeline": "Development Period: July 2025 - September 2025",
+        "Description": "The Flesh Pit is a small dungeon crawler set in the world of The Mystery Flesh Pit by Trevor Roberts. Initially, we didn’t have much of an idea beyond the setting and some basic gameplay concepts. Development started quickly, and we got a lot done in a single month. Unfortunately, because of this loose design, we lost much of the game's direction, and our motivation dwindled. These reasons, paired with both of us being busy outside of development, meant that The Flesh Pit had to be dropped for the time being. <br><br>The Flesh Pit has the most complete set of art assets of any project we’ve made so far, including 15 unique rooms, ~5 items, and 40+ reusable props/assets. Below is a feature list for the game in its current state.",
+        "MainImage": "images/FleshMain.png",
+        "GameplayImages": [
             {
-                "image1":"images/Flesh1.jpg",
-                "image2":"images/Flesh2.jpg",
-                "image3":"images/Flesh3.jpg",
-                "image4":"images/Flesh4.jpg",
-                "image5":"images/Flesh5.jpg",
-                "image6":"images/Flesh6.jpg",
-                "image7":"images/Flesh7.png",
-                "image8":"images/Flesh8.jpg",
-                "image9":"images/Flesh9.png"
+                "image1": "images/Flesh1.jpg",
+                "image2": "images/Flesh2.jpg",
+                "image3": "images/Flesh3.jpg",
+                "image4": "images/Flesh4.jpg",
+                "image5": "images/Flesh5.jpg",
+                "image6": "images/Flesh6.jpg",
+                "image7": "images/Flesh7.png",
+                "image8": "images/Flesh8.jpg",
+                "image9": "images/Flesh9.png"
             }
         ],
-        "Cover":"images/FP.jpg",
-        "SongData":[
+        "Cover": "images/FP.jpg",
+        "SongData": [
             {
-                "Title":"Willow Leaves",
-                "MP3":"audio/Willow Leaves.mp3"
+                "Title": "Willow Leaves",
+                "MP3": "audio/Willow Leaves.mp3"
             }
         ],
-        "Link":"https://drive.google.com/drive/folders/1MLYYwRw33tN2mTroJyjaQWGZPgBexnx5?usp=sharing"
+        "Link": "https://drive.google.com/drive/folders/1MLYYwRw33tN2mTroJyjaQWGZPgBexnx5?usp=sharing",
+        "Resources": [
+            {
+                "Label": "Mystery Flesh Pit National Park",
+                "Url": "https://mysteryfleshpitnationalpark.com/"
+            }
+        ]
     },
     {
-        "id":3,
-        "Title":"Lasting Leviathan",
-        "ShortDescription":"Lasting Leviathan was our first successful game jam project. It’s a short fishing tycoon game where the player needs to manage their crew and make enough profit to eventually hunt down the Leviathan. This was a good test of our skills under pressure and time constraints.",
-        "Timeline":"Development Period: September 2025, within 3 Days",
-        "Description":"Lasting Leviathan is a small game jam project we made within 3 days. At this point we had never developed a game past a demo state, so this was our first attempt to have a playable game from start to finish. We succeeded, but the Lasting Leviathan lacked a lot of polish and was missing a lot of the “fun” elements it needed. Even so, it proved that we could make a complete game and it was a good test of our skills. Below is a list of this game's final features.",
-        "MainImage":"images/LastingMain.jpg",
-        "GameplayImages":[
+        "id": 3,
+        "Title": "Lasting Leviathan",
+        "ShortDescription": "Lasting Leviathan was our first successful game jam project. It’s a short fishing tycoon game where the player needs to manage their crew and make enough profit to eventually hunt down the Leviathan. This was a good test of our skills under pressure and time constraints.",
+        "Timeline": "Development Period: September 2025, within 3 Days",
+        "Description": "Lasting Leviathan is a small game jam project we made within 3 days. At this point we had never developed a game past a demo state, so this was our first attempt to have a playable game from start to finish. We succeeded, but the Lasting Leviathan lacked a lot of polish and was missing a lot of the “fun” elements it needed. Even so, it proved that we could make a complete game and it was a good test of our skills. Below is a list of this game's final features.",
+        "MainImage": "images/LastingMain.jpg",
+        "GameplayImages": [
             {
-                "image1":"images/Lasting3.jpg",
-                "image2":"images/Lasting4.jpg",
-                "image3":"images/Lasting5.jpg",
-                "image4":"images/Lasting6.jpg",
-                "image5":"images/Lasting7.jpg",
-                "image6":"images/Leviathan1.png",
-                "image7":"images/Leviathan2.png"
+                "image1": "images/Lasting3.jpg",
+                "image2": "images/Lasting4.jpg",
+                "image3": "images/Lasting5.jpg",
+                "image4": "images/Lasting6.jpg",
+                "image5": "images/Lasting7.jpg",
+                "image6": "images/Leviathan1.png",
+                "image7": "images/Leviathan2.png"
             }
         ],
-        "Link":"https://drive.google.com/drive/folders/1YTIimNUOG7MIG8gqrI3WjKuPvnmSVNLf?usp=sharing"
+        "Link": "https://drive.google.com/drive/folders/1YTIimNUOG7MIG8gqrI3WjKuPvnmSVNLf?usp=sharing",
+        "Resources": [
+            {
+                "Label": "itch.io game jams",
+                "Url": "https://itch.io/jams"
+            }
+        ]
     },
     {
-        "id":4,
-        "Title":"Fishy Fishy",
-        "ShortDescription":"Fishy Fishy was our first real attempt at making a full video game, planned to have multiple locations, a full game loop, and a complete story arc. It was meant to be a fishing tycoon where you would shoot fish, catch them, and sell them for profit",
-        "Timeline":"Development Period: April 2025 - July 2025",
-        "Description":"Fishy Fishy is a goofy fishing simulator that we decided to start working on once we got back on our feet from our previous project. The idea essentially began as “what if you shoot fish to catch them?” and then grew from there. This was the second project we ever worked on in Unity, so we were still learning as we created Fishy Fishy. (Fun Fact: at one point, Benny started learning how to bake lighting into the environment, and when doing so, added an entire gigabyte to the games file size by accident because the entire city background was being calculated in the bake) Eventually both of us had learned so much in our fields that we couldn’t continue to work on a game with outdated/spaghetti code, and unoptimized models, so we moved on to a new project. <br><br>Fishy Fishy is technically our only game to have a fully voiced character that you can interact with. It also has the biggest soundtrack Zack has made so far. Towards the end of development, we added many disjointed/goofy features that we thought would be funny. Below is a feature list for the game in its current state.",
-        "MainImage":"images/FishyMain.png",
-        "GameplayImages":[
+        "id": 4,
+        "Title": "Fishy Fishy",
+        "ShortDescription": "Fishy Fishy was our first real attempt at making a full video game, planned to have multiple locations, a full game loop, and a complete story arc. It was meant to be a fishing tycoon where you would shoot fish, catch them, and sell them for profit",
+        "Timeline": "Development Period: April 2025 - July 2025",
+        "Description": "Fishy Fishy is a goofy fishing simulator that we decided to start working on once we got back on our feet from our previous project. The idea essentially began as “what if you shoot fish to catch them?” and then grew from there. This was the second project we ever worked on in Unity, so we were still learning as we created Fishy Fishy. (Fun Fact: at one point, Benny started learning how to bake lighting into the environment, and when doing so, added an entire gigabyte to the games file size by accident because the entire city background was being calculated in the bake) Eventually both of us had learned so much in our fields that we couldn’t continue to work on a game with outdated/spaghetti code, and unoptimized models, so we moved on to a new project. <br><br>Fishy Fishy is technically our only game to have a fully voiced character that you can interact with. It also has the biggest soundtrack Zack has made so far. Towards the end of development, we added many disjointed/goofy features that we thought would be funny. Below is a feature list for the game in its current state.",
+        "MainImage": "images/FishyMain.png",
+        "GameplayImages": [
             {
-                "image1":"images/Fishy1.jpg",
-                "image2":"images/Fishy2.jpg",
-                "image3":"images/Fishy3.jpg",
-                "image4":"images/Fishy4.jpg",
-                "image5":"images/Fishy5.jpg",
-                "image6":"images/Fishy6.jpg"
+                "image1": "images/Fishy1.jpg",
+                "image2": "images/Fishy2.jpg",
+                "image3": "images/Fishy3.jpg",
+                "image4": "images/Fishy4.jpg",
+                "image5": "images/Fishy5.jpg",
+                "image6": "images/Fishy6.jpg"
             }
         ],
-        "Cover":"images/FF.jpg",
-        "SongData":[
+        "Cover": "images/FF.jpg",
+        "SongData": [
             {
-                "Title":"Lost Locus",
-                "MP3":"audio/Lost Locus.mp3"
+                "Title": "Lost Locus",
+                "MP3": "audio/Lost Locus.mp3"
             },
             {
-                "Title":"Diving Fishing",
-                "MP3":"audio/Divine Fishing.mp3"
+                "Title": "Divine Fishing",
+                "MP3": "audio/Divine Fishing.mp3"
             },
             {
-                "Title":"Boastful Bears",
-                "MP3":"audio/Boastful Bears.mp3"
+                "Title": "Boastful Bears",
+                "MP3": "audio/Boastful Bears.mp3"
             },
             {
-                "Title":"High Class",
-                "MP3":"audio/High Class.mp3"
+                "Title": "High Class",
+                "MP3": "audio/High Class.mp3"
             }
         ],
-        "Link":"https://drive.google.com/drive/folders/1RTrM61nmQ_Q6B-NaNhxXxjwO5xJAAdB0?usp=sharing"
+        "Link": "https://drive.google.com/drive/folders/1RTrM61nmQ_Q6B-NaNhxXxjwO5xJAAdB0?usp=sharing",
+        "Resources": [
+            {
+                "Label": "Unity",
+                "Url": "https://unity.com/"
+            }
+        ]
     },
     {
-        "id":5,
-        "Title":"Generic Horror Game",
-        "ShortDescription":"Baked Biscuits original game. We started this project to test if we could really make a game. It was intended to be a short horror game where you play as a school janitor after hours. This wasn't a very well-made game, but it showcases our first attempts at simple game mechanics.",
-        "Timeline":"Development Period: December 2024 - January 2025",
-        "Description":"Untitled Horror Game was our first attempt at a game. This was the first time either of us had really used Unity, or really any real game engine. The project introduced us to concepts like version control, prefabs, baked lighting, and more. UHG was supposed to be a short and simple game. It was set in a British school in the 90s after hours, and you were the sole janitor/maintenance guy. We both wanted our company name to match the game's setting, so we chose “biscuits” because it sounded British; that's how we came up with Baked Biscuit. UHG essentially turned into a cleaning simulator with some tasks mixed in; there was almost no horror.",
-        "MainImage":"images/HorrorMain.jpg",
-        "GameplayImages":[
+        "id": 5,
+        "Title": "Generic Horror Game",
+        "ShortDescription": "Baked Biscuits original game. We started this project to test if we could really make a game. It was intended to be a short horror game where you play as a school janitor after hours. This wasn't a very well-made game, but it showcases our first attempts at simple game mechanics.",
+        "Timeline": "Development Period: December 2024 - January 2025",
+        "Description": "Untitled Horror Game was our first attempt at a game. This was the first time either of us had really used Unity, or really any real game engine. The project introduced us to concepts like version control, prefabs, baked lighting, and more. UHG was supposed to be a short and simple game. It was set in a British school in the 90s after hours, and you were the sole janitor/maintenance guy. We both wanted our company name to match the game's setting, so we chose “biscuits” because it sounded British; that's how we came up with Baked Biscuit. UHG essentially turned into a cleaning simulator with some tasks mixed in; there was almost no horror.",
+        "MainImage": "images/HorrorMain.jpg",
+        "GameplayImages": [
             {
-                "image1":"images/Horror1.jpg",
-                "image2":"images/Horror2.jpg",
-                "image3":"images/Horror3.jpg",
-                "image4":"images/Horror4.jpg",
-                "image5":"images/Horror5.jpg",
-                "image6":"images/Horror6.jpg",
-                "image7":"images/Horror7.jpg"
+                "image1": "images/Horror1.jpg",
+                "image2": "images/Horror2.jpg",
+                "image3": "images/Horror3.jpg",
+                "image4": "images/Horror4.jpg",
+                "image5": "images/Horror5.jpg",
+                "image6": "images/Horror6.jpg",
+                "image7": "images/Horror7.jpg"
             }
         ],
-        "Link":"https://drive.google.com/drive/folders/12K_xLnidZ9m_cJbtKuetDsKXtaJP_FI7?usp=sharing"
+        "Link": "https://drive.google.com/drive/folders/12K_xLnidZ9m_cJbtKuetDsKXtaJP_FI7?usp=sharing",
+        "Resources": [
+            {
+                "Label": "Unity Learn",
+                "Url": "https://learn.unity.com/"
+            },
+            {
+                "Label": "Git",
+                "Url": "https://git-scm.com/"
+            }
+        ]
     }
 ]

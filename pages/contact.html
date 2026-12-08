@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baked Biscuit - Contact</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="contact">
+    <header>
+        <h1><img src="../images/BB_logo.png" alt="Baked Biscuit logo">Baked Biscuit</h1>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="team.html">Team</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Team Contact Info</h2>
+        </section>
+        <section class="contact-info">
+            <h3>Email</h3>
+            <a href="mailto:ABakedBiscuit@gmail.com">ABakedBiscuit@gmail.com</a>
+        </section>
+        <section class="contact-links">
+            <h3>Community</h3>
+            <a href="https://discord.gg/CVBgazMQVh">Discord Server Link</a>
+        </section>
+        <p class="contact-note">We&rsquo;d love to hear from you!</p>
+        <section class="contact-form">
+            <h3>Send us feedback</h3>
+            <form method="post" action="https://formspree.io/f/YOUR_FORM_ID">
+                <input type="hidden" name="_subject" value="New message from the Baked Biscuit website">
+                <p>
+                    <label for="name">Your name</label>
+                    <input type="text" id="name" name="name">
+                </p>
+                <p>
+                    <label for="email">Your email</label>
+                    <input type="email" id="email" name="email">
+                </p>
+                <p>
+                    <label for="topic">What is this about?</label>
+                    <select id="topic" name="topic">
+                        <option value="feedback">Game feedback</option>
+                        <option value="bug">Bug report</option>
+                        <option value="collab">Working together</option>
+                        <option value="other">Something else</option>
+                    </select>
+                </p>
+                <fieldset>
+                    <legend>How did you find us?</legend>
+                    <input type="radio" id="found-discord" name="found" value="discord">
+                    <label for="found-discord">Discord</label>
+                    <input type="radio" id="found-friend" name="found" value="friend">
+                    <label for="found-friend">A friend</label>
+                    <input type="radio" id="found-search" name="found" value="search">
+                    <label for="found-search">Web search</label>
+                </fieldset>
+                <fieldset>
+                    <legend>Which of our games have you played?</legend>
+                    <input type="checkbox" id="played-kitchen" name="played" value="culture-kitchen">
+                    <label for="played-kitchen">Culture Kitchen</label>
+                    <input type="checkbox" id="played-flesh" name="played" value="flesh-pit">
+                    <label for="played-flesh">The Flesh Pit</label>
+                    <input type="checkbox" id="played-leviathan" name="played" value="lasting-leviathan">
+                    <label for="played-leviathan">Lasting Leviathan</label>
+                    <input type="checkbox" id="played-fishy" name="played" value="fishy-fishy">
+                    <label for="played-fishy">Fishy Fishy</label>
+                    <input type="checkbox" id="played-horror" name="played" value="generic-horror-game">
+                    <label for="played-horror">Generic Horror Game</label>
+                </fieldset>
+                <p>
+                    <label for="message">Your message</label>
+                    <textarea id="message" name="message" rows="6" cols="40"></textarea>
+                </p>
+                <p>
+                    <input type="submit" value="Send message">
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 Baked Biscuit &ndash; <a href="contact.html">Get in touch</a> &ndash; <a href="projects.html">Project List</a>
+    </footer>
+</body>
+</html>
